@@ -1,24 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="Иракли Чикобава, AI/NLP-инженер" width="100%">
-</picture>
+<p><a href="https://t.me/Ah1ok"><img align="top" width="100%" src="assets/sky.svg" alt="Иракли Чикобава, AI-инженер. Написать в Telegram"></a><a href="https://digital.sber.ru/ru/sberpress/obrazovanie/article?blockID=cae5dec3-0369-4139-950d-56308a727059&amp;lang=ru&amp;newsID=53de962d-bbf5-4e7e-810d-14b93c772c33&amp;regionID=77&amp;type=NEWS"><img align="top" width="100%" src="assets/quantum.svg" alt="AI Challenge 2026 от Сбера. Первое место в задаче Российского квантового центра. Итоги конкурса"></a><a href="https://github.com/ahiokk/looped-models/blob/main/README_RU.md"><img align="top" width="100%" src="assets/loop.svg" alt="Looped Models. Тестовое для T-Lab Т-Банка. Как модель выбирает следующее слово за 16 проходов"></a><a href="https://github.com/ahiokk/localscript-lua-agent"><img align="top" width="100%" src="assets/lua.svg" alt="Хакатон МТС True Tech Hack 2026. Как LocalScript находит и исправляет ошибку в коде на Lua"></a><a href="https://habr.com/ru/articles/1090488/"><img align="top" width="100%" src="assets/night.svg" alt="Моя статья на Хабре «Один мозг на два компьютера». Память Claude Code в Git"></a><a href="https://github.com/ahiokk#js-contribution-activity-description"><img align="top" width="100%" src="assets/activity.svg" alt="Мой календарь активности на GitHub. Каждый квадрат показывает один день"></a></p>
 
-Учусь на ML-инженера в РЭУ им. Плеханова, выпускаюсь в 2027. Занимаюсь NLP и LLM. Дообучаю трансформеры под классификацию, собираю агентов с вызовом инструментов, обучал языковую модель с нуля на русском корпусе.
+<details>
+<summary>Проекты и контакты</summary>
 
-Что стоит открыть.
+Я Иракли Чикобава. Обучаю языковые модели и пишу инструменты для разработчиков. Связаться со мной можно [в Telegram](https://t.me/Ah1ok) или [по почте](mailto:irakli1408@yandex.ru).
 
-- [bank-support-ai-agent](https://github.com/ahiokk/bank-support-ai-agent). Агент поддержки банка. RuBERT определяет интент обращения, дальше LLM решает, куда пойти. В Postgres за выпиской, в базу знаний за ответом или к живому оператору.
-- [localscript-lua-agent](https://github.com/ahiokk/localscript-lua-agent). Генератор Lua-кода с хакатона МТС. Проверяет собственный вывод компилятором и переписывает, если не собралось. Живёт на локальной модели и наружу не ходит.
-- [russian-llm-pretrain-and-sft](https://github.com/ahiokk/russian-llm-pretrain-and-sft). Свой BPE-токенизатор, pretrain мини-Llama с нуля, потом SFT поверх Qwen.
-- [Dazzle](https://github.com/ahiokk/Dazzle). Тут без нейросетей. Настольная программа, которая заводит накладные поставщиков автозапчастей в базу магазина. Написал, потому что их набивали руками. Ей пользуются каждый день.
+**[AI Challenge 2026](https://digital.sber.ru/ru/sberpress/obrazovanie/article?blockID=cae5dec3-0369-4139-950d-56308a727059&lang=ru&newsID=53de962d-bbf5-4e7e-810d-14b93c772c33&regionID=77&type=NEWS)**. Занял первое место в задаче Российского квантового центра. Подбирал углы для квантового алгоритма QAOA. В конкурсе Сбера и Альянса в сфере искусственного интеллекта участвовали 16 тысяч школьников и студентов из 95 стран. На выбор было десять задач.
 
-Метрики, графики и разбор граблей лежат в README каждого проекта.
+**[Looped Models](https://github.com/ahiokk/looped-models/blob/main/README_RU.md)**. В тестовом задании для T-Lab Т-Банка я обучил модель предсказывать следующее слово. Она пропускает текст через один и тот же блок 16 раз. На табло видно, как модель продолжает фразу `I was born in New`. На четвёртом проходе лидирует `York` с вероятностью 3,5 %. К шестнадцатому она вырастает до 43 %. [Веса модели на Hugging Face](https://huggingface.co/ahiok/looped-fineweb-10m).
 
-<p align="center">
-  <samp>
-    <a href="https://t.me/Ah1ok">telegram</a> ·
-    <a href="mailto:irakli1408@yandex.ru">почта</a> ·
-    <a href="https://leetcode.com/u/ahiok">leetcode</a>
-  </samp>
-</p>
+**[LocalScript](https://github.com/ahiokk/localscript-lua-agent)**. На [хакатоне МТС True Tech Hack](https://truetecharena.ru/contests/true-tech-hack2026) сделал локального агента для MWS Octapi. Он пишет код на Lua и проверяет его через `luac`. В примере на экране агент находит ошибку и добавляет пропущенный `end`.
+
+**[Один мозг на два компьютера](https://habr.com/ru/articles/1090488/)**. Написал на Хабре, как синхронизировал память Claude Code между ноутбуком и ПК через Git.
+
+</details>
